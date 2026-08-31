@@ -17,5 +17,7 @@
     "appVersion": 2,
     "bundlePath": "https://drive.google.com/file/d/1CvTwqTemSB5s86s62vSn8y9GoevbO-sl/view?usp=drive_link",
     "showAds": false,
-    "notes_text": ""
+    "notes_text": "",
+    "pongal_dates": ["14-01-2027", "15-01-2027", "16-01-2027"],                                                                                                                                              
+    "countdown_target": "14-01-2027" 
 }

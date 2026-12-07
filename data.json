@@ -20,5 +20,12 @@
     "notes_text": "",
      "festival_buttons": [                                                                                                                                                                                    
     {"name": "", "date": ""}
-  ]
+  ],
+  "screen_timer_seconds": "off",                                                                                                                                                                                 
+  "enable_latest_pay": "false",                                                                                                                                                                                  
+  "monthly_new": "monthtly_250_plan",                                                                                                                                                                                             
+  "3months_new": "three_months_plan_600",                                                                                                                                                                                             
+  "sub_title": "Unlock Premium features",                                                                                                                                                                                               
+  "sub_offer_text": "",                                                                                                                                                                                          
+  "sub_badge_3months": "Unlock Offer Prize"
 }

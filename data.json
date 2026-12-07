@@ -22,7 +22,7 @@
     {"name": "", "date": ""}
   ],
   "screen_timer_seconds": "off",                                                                                                                                                                                 
-  "enable_latest_pay": "false",                                                                                                                                                                                  
+  "enable_latest_pay": "true",                                                                                                                                                                                  
   "monthly_new": "monthtly_250_plan",                                                                                                                                                                                             
   "3months_new": "three_months_plan_600",                                                                                                                                                                                             
   "sub_title": "Unlock Premium features",                                                                                                                                                                                               

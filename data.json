@@ -21,7 +21,7 @@
      "festival_buttons": [                                                                                                                                                                                    
     {"name": "", "date": ""}
   ],
-  "screen_timer_seconds": "off",                                                                                                                                                                                 
+  "screen_timer_seconds": "25",                                                                                                                                                                                 
   "enable_latest_pay": "true",                                                                                                                                                                                  
   "monthly_new": "monthtly_250_plan",                                                                                                                                                                                             
   "3months_new": "three_months_plan_600",                                                                                                                                                                                             

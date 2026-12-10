@@ -21,8 +21,8 @@
      "festival_buttons": [                                                                                                                                                                                    
     {"name": "", "date": ""}
   ],
-  "screen_timer_seconds": "10",                                                                                                                                                                                 
-  "enable_latest_pay": "true",                                                                                                                                                                                  
+  "screen_timer_seconds": "off",                                                                                                                                                                                 
+  "enable_latest_pay": "false",                                                                                                                                                                                  
   "monthly_new": "monthtly_250_plan",                                                                                                                                                                                             
   "3months_new": "three_months_plan_600",                                                                                                                                                                                             
   "sub_title": "Unlock Premium features",                                                                                                                                                                                               
